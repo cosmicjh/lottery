@@ -162,6 +162,38 @@
       "cutoff": "2026-12-10T08:00:00.000Z",
       "trainingEndRound": null,
       "source": "algorithm-no-data"
+    },
+    {
+      "round": 346,
+      "version": "pension720-suffix-v1",
+      "tickets": [
+        {
+          "group": 4,
+          "number": "386991"
+        },
+        {
+          "group": 4,
+          "number": "383009"
+        },
+        {
+          "group": 1,
+          "number": "632078"
+        },
+        {
+          "group": 3,
+          "number": "667850"
+        },
+        {
+          "group": 3,
+          "number": "395676"
+        }
+      ],
+      "strategy": "dispersed",
+      "seedHash": "5366ee5af0b41bddad45aef3caaf3a4e53614759f516d8c06c71c954ed426dfc",
+      "createdAt": "2026-12-11T04:27:13.267Z",
+      "cutoff": "2026-12-17T08:00:00.000Z",
+      "trainingEndRound": null,
+      "source": "algorithm-no-data"
     }
   ]
 }
