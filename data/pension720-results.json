@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "product": "pension720",
-  "checkedAt": "2026-12-28T06:44:05.428Z",
-  "lastVerifiedRound": 347,
-  "completeThroughRound": 347,
+  "checkedAt": "2026-12-31T18:50:02.592Z",
+  "lastVerifiedRound": 348,
+  "completeThroughRound": 348,
   "missingCount": 0,
   "missingRounds": [],
   "dateSequenceWarnings": [],
-  "status": "공식 확인 347회까지 연속 수집 완료",
+  "status": "공식 확인 348회까지 연속 수집 완료",
   "draws": [
     {
       "round": 1,
@@ -3129,6 +3129,15 @@
       "group": 5,
       "number": "329786",
       "bonus": "080077",
+      "source": "official",
+      "sourceUrl": "https://www.dhlottery.co.kr/pt720/selectPstPt720WnList.do"
+    },
+    {
+      "round": 348,
+      "date": "2026-12-31",
+      "group": 4,
+      "number": "919223",
+      "bonus": "649555",
       "source": "official",
       "sourceUrl": "https://www.dhlottery.co.kr/pt720/selectPstPt720WnList.do"
     }
